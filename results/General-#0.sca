@@ -1,0 +1,66 @@
+version 3
+run General-0-20251029-22:35:05-25436
+attr configname General
+attr datetime 20251029-22:35:05
+attr datetimef 20251029-223505
+attr experiment General
+attr inifile omnetpp.ini
+attr iterationvars ""
+attr iterationvarsd ""
+attr iterationvarsf ""
+attr measurement ""
+attr network StopAndWaitNetwork
+attr processid 25436
+attr repetition 0
+attr replication #0
+attr resultdir results
+attr runnumber 0
+attr seedset 0
+config network StopAndWaitNetwork
+config StopAndWaitNetwork.senderTimeout 0.5s
+config StopAndWaitNetwork.totalPackets 10
+config StopAndWaitNetwork.channelDelay 0.1s
+config StopAndWaitNetwork.channelDatarate 1Mbps
+config StopAndWaitNetwork.channelError 0.1
+
+par StopAndWaitNetwork.sender.out.channel typename "\"ned.DatarateChannel\""
+par StopAndWaitNetwork.sender.out.channel disabled false
+attr mutable ""
+par StopAndWaitNetwork.sender.out.channel delay 0.1s
+attr mutable ""
+attr unit s
+par StopAndWaitNetwork.sender.out.channel datarate 1e+06bps
+attr mutable ""
+attr unit bps
+par StopAndWaitNetwork.sender.out.channel ber 0
+attr mutable ""
+par StopAndWaitNetwork.sender.out.channel per 0.1
+attr mutable ""
+par StopAndWaitNetwork.receiver.out.channel typename "\"ned.DatarateChannel\""
+par StopAndWaitNetwork.receiver.out.channel disabled false
+attr mutable ""
+par StopAndWaitNetwork.receiver.out.channel delay 0.1s
+attr mutable ""
+attr unit s
+par StopAndWaitNetwork.receiver.out.channel datarate 1e+06bps
+attr mutable ""
+attr unit bps
+par StopAndWaitNetwork.receiver.out.channel ber 0
+attr mutable ""
+par StopAndWaitNetwork.receiver.out.channel per 0.1
+attr mutable ""
+par StopAndWaitNetwork.sender typename "\"stop_and_wait.Sender\""
+par StopAndWaitNetwork.sender timeout 0.5s
+attr unit s
+par StopAndWaitNetwork.sender totalPacketsToSend 10
+par StopAndWaitNetwork.receiver typename "\"stop_and_wait.Receiver\""
+par StopAndWaitNetwork typename "\"stop_and_wait.StopAndWaitNetwork\""
+par StopAndWaitNetwork channelDelay 0.1s
+attr unit s
+par StopAndWaitNetwork channelDatarate 1e+06bps
+attr unit bps
+par StopAndWaitNetwork channelError 0.1
+par StopAndWaitNetwork senderTimeout 0.5s
+attr unit s
+par StopAndWaitNetwork totalPackets 10
+
